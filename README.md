@@ -167,10 +167,7 @@ JWT_EXPIRE=7d
 NODE_ENV=development
 ```
 
-**For MongoDB Atlas (Cloud):**
-```
-MONGODB_URL=mongodb+srv://username:password@cluster.mongodb.net/contact-management?retryWrites=true&w=majority
-```
+
 
 4. Ensure MongoDB is running:
 ```bash
